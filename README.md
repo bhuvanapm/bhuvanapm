@@ -23,4 +23,4 @@ Currently strengthening my programming and technical skills through continuous l
 ## 🔗 Connect With Me
 
 - **LinkedIn:** [Bhuvana P](https://www.linkedin.com/in/bhuvana-p-5011543b8)
-- **GitHub:** [My GitHub Profile](https://github.com/bhuvanapm
+- **GitHub:** [My GitHub Profile](https://github.com/bhuvanapm)
